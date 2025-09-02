@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="my-cart.css">
+</head>
+<body>
+    <header class="header">
+    <h1>My Cart</h1>
+  </header>
+
+  <main class="cart-container">
+
+    <!-- Cart Item 1 -->
+    <div class="cart-item">
+      <img src="images/the great gatsby by f_ scott fitzgerald.jpg" alt="Book Cover">
+      <div class="item-details">
+        <h2>The Great Gatsby</h2>
+        <p>by F. Scott Fitzgerald</p>
+        <div class="quantity">
+          <label>Qty:</label>
+          <input type="number" value="1" min="1">
+        </div>
+        <button class="remove-btn">Remove</button>
+      </div>
+      <div class="price-details">
+        <p>$12.99</p>
+        <p class="subtotal">$12.99</p>
+      </div>
+    </div>
+
+    <!-- Cart Item 2 -->
+    <div class="cart-item">
+      <img src="images/George Orwell BBC Arena Documentary, 1984_ this….jpg" alt="Book Cover">
+      <div class="item-details">
+        <h2>1984</h2>
+        <p>by George Orwell</p>
+        <div class="quantity">
+          <label>Qty:</label>
+          <input type="number" value="2" min="1">
+        </div>
+        <button class="remove-btn">Remove</button>
+      </div>
+      <div class="price-details">
+        <p>$9.99</p>
+        <p class="subtotal">$19.98</p>
+      </div>
+    </div>
+
+    <!-- Cart Summary -->
+    <div class="cart-summary">
+      <h3>Total: $32.97</h3>
+      <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+
+  </main>
+</body>
+</html>
